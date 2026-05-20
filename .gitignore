@@ -1,0 +1,7 @@
+# NetBeans specific
+/build/
+/nbproject/private/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
